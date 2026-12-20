@@ -5,8 +5,8 @@ Shared rules for every coding agent in this repository.
 ## Project
 
 Personal portfolio: Next.js 15 (App Router), React 19, Tailwind CSS 3, GSAP and Lenis. It is a fork of
-[Tajmirul/portfolio-2.0](https://github.com/Tajmirul/portfolio-2.0): keep the attribution in `README.md`,
-`LICENSE` and the site credit.
+[Tajmirul/portfolio-2.0](https://github.com/Tajmirul/portfolio-2.0): keep the attribution in `README.md`
+and `LICENSE`.
 
 - `app/`: routes, with the sections of each page in `_components/`.
 - `components/`: shared components.
